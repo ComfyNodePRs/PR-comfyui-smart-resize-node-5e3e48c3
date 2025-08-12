@@ -1,0 +1,23 @@
+[build-system]
+requires = ["wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-smart-resize-node"
+version = "1.0.0"
+description = "Smart resize node for ComfyUI that handles portrait/landscape images with short/long side specification"
+authors = [
+    {name = "Claude Code"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "torchvision", 
+    "Pillow",
+    "numpy"
+]
+
+[project.urls]
+Homepage = "https://github.com/username/comfyui-smart-resize-node"
